@@ -5,6 +5,8 @@
 
 **Rust implementation of the [Signet](https://github.com/forgesworn/signet) identity protocol on Nostr.**
 
+**Needs:** Rust 1.74+. No network, no money, no account; it has event types and the canonical event id, with no signature verification yet.
+
 Mirrors the [`signet-protocol`](https://www.npmjs.com/package/signet-protocol) npm package. The wire format is identical, and the canonical event id computed here matches the TypeScript side, locked by shared test vectors. Signature verification is planned, not yet present.
 
 > Status: **0.1.x — core types + NIP-01 canonical event id shipped.** BIP-340 Schnorr verification, credential parsing, and the server-side challenge nonce table land in upcoming minors. The wire format is stable; the API surface above it will grow additively.

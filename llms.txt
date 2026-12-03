@@ -6,6 +6,8 @@
 > is the Rust counterpart of the `signet-protocol` npm package: same wire
 > format, cross-impl test vectors, one source of truth.
 
+Needs: Rust 1.74+. No network, no money, no account; it has event types and the canonical event id, with no signature verification yet.
+
 For engine and appliance authors who need Signet verification outside
 JavaScript: voxel games, embedded signing hardware, custom Nostr relays,
 native multiplayer servers. The canonical event id computed here matches the
